@@ -2,19 +2,20 @@
 Numer grupy: 5
 Nazwa projektu: AIEduYouth
 Opis: Analiza wykorzystania narzędzi AI przez uczniów i studentów w edukacji, ze szczególnym uwzględnieniem nastolatków (high school) i młodych dorosłych (undergrads), wzorców zadań, sukcesów sesji oraz dyscyplin akademickich.
+
 ===GRUPA===
-Lab grupa, 72541, Paczesny, Bartłomiej
-Lab grupa, 71712, Wiernicka, Klara
-Lab grupa, 71653, Pelc, Denis
-Lab grupa, 72710, Runowski, Karol
-Lab grupa, 71650, Olchowik, Jan
+1, 72541, Paczesny, Bartłomiej
+1, 71712, Wiernicka, Klara
+1, 71653, Pelc, Denis
+1, 72710, Runowski, Karol
+1, 71650, Olchowik, Jan
 
 ===WKLAD===
-72541, Paczesny, Bartłomiej: 20% wkładu. Integracja źródeł danych i pipeline download (Kaggle/StackOverflow/YPS), konfiguracja środowiska oraz uruchomienia end-to-end.
-71712, Wiernicka, Klara: 20% wkładu. Czyszczenie i standaryzacja danych do wspólnego schematu (StudentLevel, TaskType, FinalOutcome, SessionLengthMin, Discipline) oraz walidacja jakości mapowania kolumn.
-71653, Pelc, Denis: 20% wkładu. Analiza RQ1 i RQ2, przygotowanie tabel wynikowych, testów statystycznych i wizualizacji porównawczych dla poziomów studentów i dyscyplin.
-72710, Runowski, Karol: 20% wkładu. Modelowanie RQ3 (regresja logistyczna + k-means), ocena metryk (accuracy, precision, recall, F1, ROC-AUC) oraz interpretacja macierzy pomyłek.
-71650, Olchowik, Jan: 20% wkładu. Opracowanie raportu końcowego (wnioski, ograniczenia, opis metod), porządkowanie artefaktów projektu oraz weryfikacja spójności dokumentacji.
+72541, Paczesny, Bartłomiej: Integracja źródeł danych i pipeline download (Kaggle/StackOverflow/YPS), konfiguracja środowiska oraz uruchomienia end-to-end.
+71712, Wiernicka, Klara: Czyszczenie i standaryzacja danych do wspólnego schematu (StudentLevel, TaskType, FinalOutcome, SessionLengthMin, Discipline) oraz walidacja jakości mapowania kolumn.
+71653, Pelc, Denis:  Analiza RQ1 i RQ2, przygotowanie tabel wynikowych, testów statystycznych i wizualizacji porównawczych dla poziomów studentów i dyscyplin.
+72710, Runowski, Karol: Modelowanie RQ3 (regresja logistyczna + k-means), ocena metryk (accuracy, precision, recall, F1, ROC-AUC) oraz interpretacja macierzy pomyłek.
+71650, Olchowik, Jan: Opracowanie raportu końcowego (wnioski, ograniczenia, opis metod), porządkowanie artefaktów projektu oraz weryfikacja spójności dokumentacji.
 
 
 ===PYTANIA BADAWCZE===
@@ -58,7 +59,7 @@ Main libraries: numpy, scipy, pandas, scikit-learn, matplotlib, seaborn
 ===ZAWARTOSC===
 P2_Grup5_Etap2/
 |
-|--- P2_Grup5_raport.txt
+|--- P2_Group5_raport.txt
 |--- raport.pdf
 |--- requirements.txt
 |--- main_short.py
