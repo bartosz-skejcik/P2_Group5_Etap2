@@ -1,0 +1,359 @@
+cluster,StudentLevel,TaskType,Discipline,SessionLengthMin
+0,Undergraduate,Writing,General,84.0
+2,High School,Research,General,234.0
+0,High School,Homework Help,General,114.0
+5,High School,Writing,General,168.0
+5,Graduate,Writing,General,162.0
+5,High School,Writing,General,84.0
+2,High School,Research,General,204.0
+1,High School,Writing,General,192.0
+0,Undergraduate,Homework Help,General,78.0
+5,High School,Writing,General,168.0
+5,High School,Writing,General,108.0
+2,Graduate,Research,General,210.0
+1,Graduate,Writing,General,192.0
+1,High School,Writing,General,252.0
+1,High School,Writing,General,282.0
+5,Graduate,Writing,General,156.0
+5,High School,Writing,General,120.0
+2,Graduate,Coding,General,156.0
+4,High School,Research,General,96.0
+1,Graduate,Writing,General,204.0
+2,Graduate,Coding,General,264.0
+1,High School,Writing,General,246.0
+4,Undergraduate,Coding,General,96.0
+1,Graduate,Writing,General,282.0
+0,Undergraduate,Writing,General,108.0
+1,Graduate,Writing,General,282.0
+1,High School,Writing,General,282.0
+2,High School,Coding,General,270.0
+5,High School,Writing,General,90.0
+5,High School,Writing,General,186.0
+1,Graduate,Writing,General,228.0
+5,Graduate,Writing,General,150.0
+4,High School,Coding,General,78.0
+0,High School,Homework Help,General,78.0
+0,Undergraduate,Writing,General,120.0
+1,High School,Writing,General,234.0
+4,Undergraduate,Research,General,108.0
+2,Graduate,Coding,General,270.0
+6,Graduate,Homework Help,General,234.0
+5,High School,Writing,General,162.0
+2,High School,Coding,General,168.0
+5,High School,Writing,General,102.0
+6,Graduate,Homework Help,General,276.0
+5,High School,Writing,General,162.0
+4,High School,Coding,General,114.0
+5,High School,Writing,General,72.0
+0,High School,Homework Help,General,72.0
+2,High School,Coding,General,156.0
+1,Graduate,Writing,General,216.0
+2,Graduate,Research,General,234.0
+2,High School,Research,General,168.0
+1,High School,Writing,General,192.0
+1,High School,Writing,General,270.0
+1,Graduate,Writing,General,258.0
+0,Undergraduate,Writing,General,60.0
+4,High School,Coding,General,90.0
+0,Undergraduate,Writing,General,108.0
+1,Graduate,Writing,General,264.0
+1,High School,Writing,General,210.0
+1,High School,Writing,General,246.0
+1,Graduate,Writing,General,192.0
+0,High School,Homework Help,General,78.0
+2,High School,Research,General,162.0
+4,Undergraduate,Coding,General,120.0
+6,High School,Homework Help,General,282.0
+1,Graduate,Writing,General,282.0
+6,High School,Homework Help,General,246.0
+6,Undergraduate,Homework Help,General,144.0
+1,High School,Writing,General,270.0
+5,Graduate,Writing,General,156.0
+5,High School,Writing,General,102.0
+5,Graduate,Writing,General,162.0
+0,Undergraduate,Homework Help,General,90.0
+2,Graduate,Research,General,222.0
+4,Undergraduate,Research,General,138.0
+6,Undergraduate,Writing,General,138.0
+5,High School,Writing,General,162.0
+4,Undergraduate,Research,General,132.0
+1,Graduate,Writing,General,216.0
+0,Undergraduate,Writing,General,114.0
+5,High School,Writing,General,126.0
+6,Undergraduate,Homework Help,General,132.0
+2,Graduate,Research,General,264.0
+1,Graduate,Writing,General,228.0
+2,High School,Research,General,216.0
+2,Graduate,Research,General,174.0
+1,Graduate,Writing,General,300.0
+1,Graduate,Writing,General,276.0
+1,High School,Writing,General,240.0
+1,High School,Writing,General,264.0
+0,Undergraduate,Writing,General,120.0
+5,High School,Writing,General,114.0
+4,High School,Coding,General,96.0
+5,Graduate,Writing,General,156.0
+1,High School,Writing,General,258.0
+1,High School,Writing,General,264.0
+5,High School,Writing,General,132.0
+6,Graduate,Homework Help,General,234.0
+5,High School,Writing,General,156.0
+2,High School,Coding,General,294.0
+4,Undergraduate,Coding,"Science, Engineering, & Technology",68.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+4,Undergraduate,Coding,Business,68.0
+4,Undergraduate,Coding,Business,68.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Nursing & Health Care,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Arts & Media,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Nursing & Health Care,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Nursing & Health Care,20.0
+0,Undergraduate,Studying,Nursing & Health Care,20.0
+0,Undergraduate,Homework Help,Nursing & Health Care,32.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+3,Undergraduate,Writing,Business,44.0
+0,Undergraduate,Studying,Theology,20.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Writing,Arts & Media,44.0
+4,Undergraduate,Coding,"Science, Engineering, & Technology",68.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+0,Undergraduate,Homework Help,Arts & Media,32.0
+0,Undergraduate,Studying,Education,20.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Studying,Theology,20.0
+0,Undergraduate,Homework Help,Business,32.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+4,Undergraduate,Coding,Business,68.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Studying,Nursing & Health Care,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Education,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,Business,32.0
+0,Undergraduate,Homework Help,Education,32.0
+0,Undergraduate,Studying,Nursing & Health Care,20.0
+4,Undergraduate,Research,Arts & Media,56.0
+0,Undergraduate,Writing,Nursing & Health Care,44.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Homework Help,Nursing & Health Care,32.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+3,Undergraduate,Writing,Business,44.0
+0,Undergraduate,Homework Help,Business,32.0
+0,Undergraduate,Homework Help,Education,32.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Homework Help,Nursing & Health Care,32.0
+4,Undergraduate,Coding,"Science, Engineering, & Technology",68.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Studying,Arts & Media,20.0
+3,Undergraduate,Writing,Business,44.0
+3,Undergraduate,Research,Business,56.0
+3,Undergraduate,Writing,Business,44.0
+0,Undergraduate,Studying,Education,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,Business,32.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+4,Undergraduate,Research,Nursing & Health Care,56.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Homework Help,Business,32.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Arts & Media,20.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Education,20.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+3,Undergraduate,Writing,Business,44.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Writing,Theology,44.0
+0,Undergraduate,Studying,Business,20.0
+3,Undergraduate,Writing,Business,44.0
+3,Undergraduate,Writing,Business,44.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Homework Help,Business,32.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+0,Undergraduate,Studying,Theology,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+4,Undergraduate,Research,Arts & Media,56.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Nursing & Health Care,20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+3,Undergraduate,Research,Business,56.0
+0,Undergraduate,Homework Help,Nursing & Health Care,32.0
+0,Undergraduate,Homework Help,Nursing & Health Care,32.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+4,Undergraduate,Research,General,56.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+3,Undergraduate,Writing,Business,44.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Nursing & Health Care,20.0
+0,Undergraduate,Studying,Theology,20.0
+0,Undergraduate,Homework Help,Arts & Media,32.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+3,Undergraduate,Writing,Business,44.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+4,Undergraduate,Coding,General,68.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Homework Help,Arts & Media,32.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+4,Undergraduate,Research,Education,56.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Education,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Theology,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Education,20.0
+4,Undergraduate,Coding,"Science, Engineering, & Technology",68.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+3,Undergraduate,Research,Business,56.0
+3,Undergraduate,Research,Business,56.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+4,Undergraduate,Coding,Business,68.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,Business,32.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+3,Undergraduate,Writing,Business,44.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+3,Undergraduate,Writing,Business,44.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Homework Help,Education,32.0
+3,Undergraduate,Writing,Business,44.0
+0,Undergraduate,Homework Help,Business,32.0
+4,Undergraduate,Coding,Business,68.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+3,Undergraduate,Research,Business,56.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+3,Undergraduate,Research,Business,56.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+3,Undergraduate,Writing,Business,44.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Writing,Arts & Media,44.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+3,Undergraduate,Writing,Business,44.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+3,Undergraduate,Research,Business,56.0
+3,Undergraduate,Research,Business,56.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+3,Undergraduate,Writing,Business,44.0
+0,Undergraduate,Homework Help,Business,32.0
+0,Undergraduate,Studying,Nursing & Health Care,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,Business,32.0
+4,Undergraduate,Coding,"Science, Engineering, & Technology",68.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Homework Help,Business,32.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Studying,Education,20.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Homework Help,Business,32.0
+3,Undergraduate,Research,Business,56.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Education,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+4,Undergraduate,Coding,Business,68.0
+3,Undergraduate,Research,Business,56.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+0,Undergraduate,Homework Help,Business,32.0
+0,Undergraduate,Studying,Business,20.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+3,Undergraduate,Writing,Business,44.0
+0,Undergraduate,Studying,Education,20.0
+0,Undergraduate,Studying,Theology,20.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Studying,"Science, Engineering, & Technology",20.0
+0,Undergraduate,Studying,Arts & Media,20.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+0,Undergraduate,Homework Help,Business,32.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+4,Undergraduate,Research,"Science, Engineering, & Technology",56.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Homework Help,Arts & Media,32.0
+0,Undergraduate,Writing,"Science, Engineering, & Technology",44.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0
+0,Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0

@@ -1,0 +1,359 @@
+StudentLevel,TaskType,Discipline,SessionLengthMin,Session_Success_Rate,Task_Difficulty_Flag,Level_Task_Match,AI_Usage_Intensity,FinalOutcome
+Undergraduate,Writing,General,84.0,0.8125,0,0,0.2690249324987386,Gave Up
+High School,Research,General,234.0,1.0,1,0,0.6440249324987386,Assignment Completed
+High School,Homework Help,General,114.0,1.0,0,0,0.3440249324987386,Assignment Completed
+High School,Writing,General,168.0,0.0,0,0,0.4790249324987387,Gave Up
+Graduate,Writing,General,162.0,0.0,0,0,0.4640249324987386,Gave Up
+High School,Writing,General,84.0,0.0,0,0,0.2690249324987386,Gave Up
+High School,Research,General,204.0,1.0,1,0,0.5690249324987386,Assignment Completed
+High School,Writing,General,192.0,0.0,0,0,0.5390249324987386,Gave Up
+Undergraduate,Homework Help,General,78.0,0.8382352941176471,0,0,0.2540249324987387,Assignment Completed
+High School,Writing,General,168.0,0.0,0,0,0.4790249324987387,Gave Up
+High School,Writing,General,108.0,0.0,0,0,0.3290249324987386,Gave Up
+Graduate,Research,General,210.0,1.0,1,0,0.5840249324987387,Assignment Completed
+Graduate,Writing,General,192.0,0.0,0,0,0.5390249324987386,Gave Up
+High School,Writing,General,252.0,0.0,0,0,0.6890249324987386,Gave Up
+High School,Writing,General,282.0,0.0,0,0,0.7640249324987386,Gave Up
+Graduate,Writing,General,156.0,0.0,0,0,0.4490249324987386,Gave Up
+High School,Writing,General,120.0,0.0,0,0,0.3590249324987387,Gave Up
+Graduate,Coding,General,156.0,1.0,1,0,0.4490249324987386,Assignment Completed
+High School,Research,General,96.0,1.0,1,0,0.2990249324987386,Assignment Completed
+Graduate,Writing,General,204.0,0.0,0,0,0.5690249324987386,Gave Up
+Graduate,Coding,General,264.0,1.0,1,0,0.7190249324987387,Assignment Completed
+High School,Writing,General,246.0,0.0,0,0,0.6740249324987386,Gave Up
+Undergraduate,Coding,General,96.0,1.0,1,0,0.2990249324987386,Assignment Completed
+Graduate,Writing,General,282.0,0.0,0,0,0.7640249324987386,Gave Up
+Undergraduate,Writing,General,108.0,0.8125,0,0,0.3290249324987386,Gave Up
+Graduate,Writing,General,282.0,0.0,0,0,0.7640249324987386,Gave Up
+High School,Writing,General,282.0,0.0,0,0,0.7640249324987386,Gave Up
+High School,Coding,General,270.0,1.0,1,0,0.7340249324987387,Assignment Completed
+High School,Writing,General,90.0,0.0,0,0,0.2840249324987386,Gave Up
+High School,Writing,General,186.0,0.0,0,0,0.5240249324987387,Gave Up
+Graduate,Writing,General,228.0,0.0,0,0,0.6290249324987387,Gave Up
+Graduate,Writing,General,150.0,0.0,0,0,0.4340249324987387,Gave Up
+High School,Coding,General,78.0,1.0,1,0,0.2540249324987387,Assignment Completed
+High School,Homework Help,General,78.0,1.0,0,0,0.2540249324987387,Assignment Completed
+Undergraduate,Writing,General,120.0,0.8125,0,0,0.3590249324987387,Gave Up
+High School,Writing,General,234.0,0.0,0,0,0.6440249324987386,Gave Up
+Undergraduate,Research,General,108.0,0.9411764705882352,1,0,0.3290249324987386,Assignment Completed
+Graduate,Coding,General,270.0,1.0,1,0,0.7340249324987387,Assignment Completed
+Graduate,Homework Help,General,234.0,1.0,0,0,0.6440249324987386,Assignment Completed
+High School,Writing,General,162.0,0.0,0,0,0.4640249324987386,Gave Up
+High School,Coding,General,168.0,1.0,1,0,0.4790249324987387,Assignment Completed
+High School,Writing,General,102.0,0.0,0,0,0.3140249324987386,Gave Up
+Graduate,Homework Help,General,276.0,1.0,0,0,0.7490249324987386,Assignment Completed
+High School,Writing,General,162.0,0.0,0,0,0.4640249324987386,Gave Up
+High School,Coding,General,114.0,1.0,1,0,0.3440249324987386,Assignment Completed
+High School,Writing,General,72.0,0.0,0,0,0.2390249324987386,Gave Up
+High School,Homework Help,General,72.0,1.0,0,0,0.2390249324987386,Assignment Completed
+High School,Coding,General,156.0,1.0,1,0,0.4490249324987386,Assignment Completed
+Graduate,Writing,General,216.0,0.0,0,0,0.5990249324987387,Gave Up
+Graduate,Research,General,234.0,1.0,1,0,0.6440249324987386,Assignment Completed
+High School,Research,General,168.0,1.0,1,0,0.4790249324987387,Assignment Completed
+High School,Writing,General,192.0,0.0,0,0,0.5390249324987386,Gave Up
+High School,Writing,General,270.0,0.0,0,0,0.7340249324987387,Gave Up
+Graduate,Writing,General,258.0,0.0,0,0,0.7040249324987387,Gave Up
+Undergraduate,Writing,General,60.0,0.8125,0,0,0.2090249324987386,Gave Up
+High School,Coding,General,90.0,1.0,1,0,0.2840249324987386,Assignment Completed
+Undergraduate,Writing,General,108.0,0.8125,0,0,0.3290249324987386,Gave Up
+Graduate,Writing,General,264.0,0.0,0,0,0.7190249324987387,Gave Up
+High School,Writing,General,210.0,0.0,0,0,0.5840249324987387,Gave Up
+High School,Writing,General,246.0,0.0,0,0,0.6740249324987386,Gave Up
+Graduate,Writing,General,192.0,0.0,0,0,0.5390249324987386,Gave Up
+High School,Homework Help,General,78.0,1.0,0,0,0.2540249324987387,Assignment Completed
+High School,Research,General,162.0,1.0,1,0,0.4640249324987386,Assignment Completed
+Undergraduate,Coding,General,120.0,1.0,1,0,0.3590249324987387,Assignment Completed
+High School,Homework Help,General,282.0,1.0,0,0,0.7640249324987386,Assignment Completed
+Graduate,Writing,General,282.0,0.0,0,0,0.7640249324987386,Gave Up
+High School,Homework Help,General,246.0,1.0,0,0,0.6740249324987386,Assignment Completed
+Undergraduate,Homework Help,General,144.0,0.8382352941176471,0,0,0.4190249324987386,Assignment Completed
+High School,Writing,General,270.0,0.0,0,0,0.7340249324987387,Gave Up
+Graduate,Writing,General,156.0,0.0,0,0,0.4490249324987386,Gave Up
+High School,Writing,General,102.0,0.0,0,0,0.3140249324987386,Gave Up
+Graduate,Writing,General,162.0,0.0,0,0,0.4640249324987386,Gave Up
+Undergraduate,Homework Help,General,90.0,0.8382352941176471,0,0,0.2840249324987386,Assignment Completed
+Graduate,Research,General,222.0,1.0,1,0,0.6140249324987387,Assignment Completed
+Undergraduate,Research,General,138.0,0.9411764705882352,1,0,0.4040249324987386,Assignment Completed
+Undergraduate,Writing,General,138.0,0.8125,0,0,0.4040249324987386,Gave Up
+High School,Writing,General,162.0,0.0,0,0,0.4640249324987386,Gave Up
+Undergraduate,Research,General,132.0,0.9411764705882352,1,0,0.3890249324987386,Assignment Completed
+Graduate,Writing,General,216.0,0.0,0,0,0.5990249324987387,Gave Up
+Undergraduate,Writing,General,114.0,0.8125,0,0,0.3440249324987386,Gave Up
+High School,Writing,General,126.0,0.0,0,0,0.3740249324987386,Gave Up
+Undergraduate,Homework Help,General,132.0,0.8382352941176471,0,0,0.3890249324987386,Assignment Completed
+Graduate,Research,General,264.0,1.0,1,0,0.7190249324987387,Assignment Completed
+Graduate,Writing,General,228.0,0.0,0,0,0.6290249324987387,Gave Up
+High School,Research,General,216.0,1.0,1,0,0.5990249324987387,Assignment Completed
+Graduate,Research,General,174.0,1.0,1,0,0.4940249324987387,Assignment Completed
+Graduate,Writing,General,300.0,0.0,0,0,0.8090249324987386,Gave Up
+Graduate,Writing,General,276.0,0.0,0,0,0.7490249324987386,Gave Up
+High School,Writing,General,240.0,0.0,0,0,0.6590249324987386,Gave Up
+High School,Writing,General,264.0,0.0,0,0,0.7190249324987387,Gave Up
+Undergraduate,Writing,General,120.0,0.8125,0,0,0.3590249324987387,Gave Up
+High School,Writing,General,114.0,0.0,0,0,0.3440249324987386,Gave Up
+High School,Coding,General,96.0,1.0,1,0,0.2990249324987386,Assignment Completed
+Graduate,Writing,General,156.0,0.0,0,0,0.4490249324987386,Gave Up
+High School,Writing,General,258.0,0.0,0,0,0.7040249324987387,Gave Up
+High School,Writing,General,264.0,0.0,0,0,0.7190249324987387,Gave Up
+High School,Writing,General,132.0,0.0,0,0,0.3890249324987386,Gave Up
+Graduate,Homework Help,General,234.0,1.0,0,0,0.6440249324987386,Assignment Completed
+High School,Writing,General,156.0,0.0,0,0,0.4490249324987386,Gave Up
+High School,Coding,General,294.0,1.0,1,0,0.7940249324987386,Assignment Completed
+Undergraduate,Coding,"Science, Engineering, & Technology",68.0,1.0,1,0,0.2290249324987386,Assignment Completed
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Coding,Business,68.0,1.0,1,0,0.2290249324987386,Idea Drafted
+Undergraduate,Coding,Business,68.0,1.0,1,0,0.2290249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Studying,Nursing & Health Care,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,Arts & Media,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,Nursing & Health Care,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,Nursing & Health Care,20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Studying,Nursing & Health Care,20.0,0.6666666666666666,0,0,0.1090249324987386,Gave Up
+Undergraduate,Homework Help,Nursing & Health Care,32.0,0.8382352941176471,0,0,0.1390249324987386,Confused
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Idea Drafted
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Assignment Completed
+Undergraduate,Studying,Theology,20.0,0.6666666666666666,0,0,0.1090249324987386,Gave Up
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Writing,Arts & Media,44.0,0.8125,0,0,0.1690249324987386,Idea Drafted
+Undergraduate,Coding,"Science, Engineering, & Technology",68.0,1.0,1,0,0.2290249324987386,Idea Drafted
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Homework Help,Arts & Media,32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Studying,Education,20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,Theology,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Confused
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Coding,Business,68.0,1.0,1,0,0.2290249324987386,Assignment Completed
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,Nursing & Health Care,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Gave Up
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,Education,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Homework Help,Education,32.0,0.8382352941176471,0,0,0.1390249324987386,Confused
+Undergraduate,Studying,Nursing & Health Care,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Research,Arts & Media,56.0,0.9411764705882352,1,0,0.1990249324987386,Confused
+Undergraduate,Writing,Nursing & Health Care,44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Homework Help,Nursing & Health Care,32.0,0.8382352941176471,0,0,0.1390249324987386,Confused
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Idea Drafted
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Confused
+Undergraduate,Homework Help,Education,32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Homework Help,Nursing & Health Care,32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Coding,"Science, Engineering, & Technology",68.0,1.0,1,0,0.2290249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Studying,Arts & Media,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Assignment Completed
+Undergraduate,Research,Business,56.0,0.9411764705882352,1,1,0.1990249324987386,Idea Drafted
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Idea Drafted
+Undergraduate,Studying,Education,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Confused
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Research,Nursing & Health Care,56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Gave Up
+Undergraduate,Studying,Arts & Media,20.0,0.6666666666666666,0,0,0.1090249324987386,Gave Up
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Gave Up
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,Education,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Writing,Theology,44.0,0.8125,0,0,0.1690249324987386,Idea Drafted
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Assignment Completed
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Studying,Theology,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Research,Arts & Media,56.0,0.9411764705882352,1,0,0.1990249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,Nursing & Health Care,20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Research,Business,56.0,0.9411764705882352,1,1,0.1990249324987386,Assignment Completed
+Undergraduate,Homework Help,Nursing & Health Care,32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Homework Help,Nursing & Health Care,32.0,0.8382352941176471,0,0,0.1390249324987386,Confused
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Research,General,56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Confused
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Assignment Completed
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Gave Up
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,Nursing & Health Care,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,Theology,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Homework Help,Arts & Media,32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Coding,General,68.0,1.0,1,0,0.2290249324987386,Assignment Completed
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Gave Up
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Homework Help,Arts & Media,32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Research,Education,56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,Education,20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,Theology,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,Education,20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Coding,"Science, Engineering, & Technology",68.0,1.0,1,0,0.2290249324987386,Idea Drafted
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Confused
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Research,Business,56.0,0.9411764705882352,1,1,0.1990249324987386,Assignment Completed
+Undergraduate,Research,Business,56.0,0.9411764705882352,1,1,0.1990249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Coding,Business,68.0,1.0,1,0,0.2290249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Idea Drafted
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Homework Help,Education,32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Idea Drafted
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Coding,Business,68.0,1.0,1,0,0.2290249324987386,Assignment Completed
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Research,Business,56.0,0.9411764705882352,1,1,0.1990249324987386,Assignment Completed
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Idea Drafted
+Undergraduate,Research,Business,56.0,0.9411764705882352,1,1,0.1990249324987386,Idea Drafted
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Confused
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Confused
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Idea Drafted
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Assignment Completed
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Writing,Arts & Media,44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Gave Up
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Idea Drafted
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Research,Business,56.0,0.9411764705882352,1,1,0.1990249324987386,Assignment Completed
+Undergraduate,Research,Business,56.0,0.9411764705882352,1,1,0.1990249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Idea Drafted
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Studying,Nursing & Health Care,20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Coding,"Science, Engineering, & Technology",68.0,1.0,1,0,0.2290249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Confused
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Studying,Education,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Research,Business,56.0,0.9411764705882352,1,1,0.1990249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Studying,Education,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Coding,Business,68.0,1.0,1,0,0.2290249324987386,Assignment Completed
+Undergraduate,Research,Business,56.0,0.9411764705882352,1,1,0.1990249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Studying,Business,20.0,0.6666666666666666,0,0,0.1090249324987386,Confused
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Writing,Business,44.0,0.8125,0,1,0.1690249324987386,Assignment Completed
+Undergraduate,Studying,Education,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,Theology,20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Studying,"Science, Engineering, & Technology",20.0,0.6666666666666666,0,0,0.1090249324987386,Idea Drafted
+Undergraduate,Studying,Arts & Media,20.0,0.6666666666666666,0,0,0.1090249324987386,Assignment Completed
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Homework Help,Business,32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Idea Drafted
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Research,"Science, Engineering, & Technology",56.0,0.9411764705882352,1,0,0.1990249324987386,Assignment Completed
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Idea Drafted
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Homework Help,Arts & Media,32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Writing,"Science, Engineering, & Technology",44.0,0.8125,0,0,0.1690249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed
+Undergraduate,Homework Help,"Science, Engineering, & Technology",32.0,0.8382352941176471,0,0,0.1390249324987386,Assignment Completed

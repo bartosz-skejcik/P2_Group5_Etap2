@@ -1,0 +1,14 @@
+StudentLevel,TaskType,correlation_sessionlength_success,sample_size
+Graduate,Coding,,3.0
+Graduate,Homework Help,,3.0
+Graduate,Research,,5.0
+Graduate,Writing,,20.0
+High School,Coding,,8.0
+High School,Homework Help,,6.0
+High School,Research,,6.0
+High School,Writing,,32.0
+Undergraduate,Coding,0.2028184785787092,14.0
+Undergraduate,Homework Help,0.27270207897991794,68.0
+Undergraduate,Research,0.1413710998902224,34.0
+Undergraduate,Studying,,111.0
+Undergraduate,Writing,-0.3988049594788714,48.0

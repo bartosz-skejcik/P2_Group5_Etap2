@@ -1,0 +1,19 @@
+AIEduYouth - Report Summary
+============================================================
+
+RQ1: Negative outcomes (Confused/Gave Up) in Coding/Research
+- Highest negative rate: Undergraduate (0.042)
+- Figure: [rq1_negative_outcome_rate.png]
+
+RQ2: Discipline outcomes for Writing/Brainstorming
+- Top completion discipline: Nursing & Health Care (1.000)
+- Figure: [rq2_discipline_performance.png]
+
+RQ3: Logistic Regression (Assignment Completed)
+- Metrics: accuracy=0.750, f1=0.640, roc_auc=0.838, cv_f1_mean=0.611
+
+Clustering
+- Best k=7 with silhouette=0.762
+
+Methodology note
+- Graduate proxy: when Graduate was missing after source mapping, a deterministic fallback promoted the top 10% of Undergraduate rows by SessionLengthMin to Graduate for 3-level comparability.

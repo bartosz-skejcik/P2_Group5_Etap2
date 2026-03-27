@@ -1,0 +1,123 @@
+AIEduYouth - Raport koncowy wynikow
+============================================================
+
+Projekt: Analiza wykorzystania narzedzi AI przez uczniow i studentow
+Grupa: 5
+Data wygenerowania: 2026-03-27
+
+1. Cel projektu
+Celem projektu byla analiza wzorcow wykorzystania AI w edukacji oraz sprawdzenie:
+- czy poziom ucznia/studenta (High School, Undergraduate, Graduate) laczy sie z negatywnym wynikiem sesji,
+- ktore dyscypliny osiagaja najlepsze rezultaty dla zadan Writing i Brainstorming,
+- jak cechy sesji i profilu studenta wspieraja predykcje sukcesu (Assignment Completed).
+
+2. Zrodla danych i jak zostaly wykorzystane
+Wykorzystano 4 zrodla:
+- Kaggle: aminasalamt/students-ai-usage-and-academic-performance
+- Kaggle: trippinglettuce/college-student-ai-use-in-school
+- Stack Overflow Developer Survey 2025
+- Young People Survey (repozytorium GitHub; dane przez Kaggle fallback miroslavsabo/young-people-survey)
+
+Sposob uzycia:
+- Dwa zrodla Kaggle stanowia baze rekordowa (sesje/proxy sesji) po standaryzacji do wspolnego schematu.
+- Stack Overflow i YPS dostarczaja cechy zagregowane (np. wiek, years code, proxy intensywnosci AI, udzial studentow).
+
+3. Przygotowanie danych i cechy
+Po standaryzacji uzyskano zbior o rozmiarze 358 rekordow.
+Rozklad StudentLevel:
+- Undergraduate: 275
+- High School: 52
+- Graduate: 31
+
+Wykorzystane cechy analityczne:
+- Session_Success_Rate
+- Task_Difficulty_Flag
+- Level_Task_Match
+- AI_Usage_Intensity
+
+Uwaga metodologiczna (Graduate proxy):
+- Poniewaz zrodla Kaggle nie zawieraly stabilnej etykiety Graduate dla wszystkich rekordow,
+  zastosowano heurystyke: najpierw inferencja na podstawie wieku, a gdy nadal brak Graduate,
+  deterministyczna promocja 10% rekordow Undergraduate o najwyzszym SessionLengthMin do klasy Graduate.
+- Heurystyka zostala dodana, aby odpowiedziec na pytanie badawcze wymagajace porownania 3 poziomow.
+
+4. Wyniki pytan badawczych
+
+RQ1. Czy High School czesciej konczy sesje jako "Confused" lub "Gave Up" (Coding/Research)?
+Wynik (negative_outcome_rate):
+- Undergraduate: 0.0417
+- Graduate: 0.0000
+- High School: 0.0000
+
+Test chi-kwadrat:
+- chi2 = 0.9436
+- p-value = 0.6239
+- df = 2
+
+Interpretacja:
+- W tej probie nie ma istotnej statystycznie roznicy miedzy poziomami StudentLevel
+  dla negatywnego wyniku w zadaniach Coding/Research.
+
+Miejsce na figure:
+[rq1_negative_outcome_rate.png]
+
+RQ2. Ktore dyscypliny maja najwyzszy SessionLengthMin i Assignment Completed dla Writing/Brainstorming?
+Top wyniki (z ograniczeniem: uwzgledniac wielkosc probki):
+- Nursing & Health Care: completion=1.000, n=1
+- Business: completion=0.625, n=16
+- Science, Engineering, & Technology: completion=0.550, n=20
+- Arts & Media: completion=0.500, n=2
+- General: completion=0.000, n=60
+
+Interpretacja:
+- Najwyzsze completion-rate pojawiaja sie czesciowo w bardzo malych probkach (np. n=1),
+  dlatego najbardziej wiarygodne porownania wymagaja progu minimalnej liczebnosci.
+- Business i Science/Engineering/Technology wypadaja relatywnie stabilnie przy wiekszej liczbie obserwacji.
+
+Miejsce na figure:
+[rq2_discipline_performance.png]
+
+RQ3. Predykcja "Assignment Completed"
+Model bazowy: regresja logistyczna
+- accuracy = 0.750
+- precision = 0.800
+- recall = 0.533
+- f1 = 0.640
+- roc_auc = 0.838
+- cv_f1_mean = 0.611 (std = 0.121)
+
+Macierz pomylek:
+- actual_0 / pred_0: 38
+- actual_0 / pred_1: 4
+- actual_1 / pred_0: 14
+- actual_1 / pred_1: 16
+
+Interpretacja:
+- Model ma dobra precyzje i AUC, ale recall jest umiarkowany,
+  co sugeruje, ze czesc pozytywnych przypadkow sukcesu nie jest wykrywana.
+
+5. Segmentacja (k-means)
+- Najlepsza liczba klastrow: k = 7
+- Najlepszy silhouette score: 0.7619
+
+Interpretacja:
+- Dane wykazuja sensowna segmentowalnosc cech numerycznych,
+  ale decyzje merytoryczne o interpretacji klastrow powinny byc wsparte analiza cech dominujacych per klaster.
+
+6. Ograniczenia
+- Czesc etykiet i zmiennych byla derivowana z roznych ankiet o odmiennym schemacie.
+- Wyniki RQ2 sa czule na male liczebnosci wybranych dyscyplin.
+- Klasa Graduate jest czesciowo oparta o proxy, nie o bezposrednie oznaczenia we wszystkich rekordach.
+
+7. Wnioski koncowe
+- Pipeline poprawnie integruje dane z Kaggle, Stack Overflow i YPS i generuje komplet artefaktow.
+- Najsilniejszy sygnal predykcyjny widoczny jest w modelu RQ3 (AUC ~0.84).
+- Dla porownan miedzy dyscyplinami nalezy raportowac progi liczebnosci,
+  aby unikac nadinterpretacji wynikow z bardzo malych grup.
+
+8. Artefakty
+- Tabele: outputs/tables/
+- Figure: outputs/figures/
+- Modele: outputs/models/
+- Dane przetworzone: data/processed/primary_enriched.csv
+- Raport: reports/P2_Grup5_raport_koncowy.txt
