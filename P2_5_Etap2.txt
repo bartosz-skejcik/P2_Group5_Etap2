@@ -57,9 +57,9 @@ Python version: Python 3.13
 Main libraries: numpy, scipy, pandas, scikit-learn, matplotlib, seaborn
 
 ===ZAWARTOSC===
-P2_Grup5_Etap2/
+P2_5_Etap2/
 |
-|--- P2_Group5_raport.txt
+|--- P2_5_raport.txt
 |--- raport.pdf
 |--- requirements.txt
 |--- main_short.py
